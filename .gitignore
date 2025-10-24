@@ -1,0 +1,6 @@
+MATCH_MY_TRIAL/
+node_modules/
+.next/
+.cache/
+*.log
+.DS_Store
